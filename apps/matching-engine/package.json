@@ -1,0 +1,13 @@
+{
+  "name": "matching-engine",
+  "private": true,
+  "scripts": {
+    "build:rust": "cargo build --release",
+    "dev:rust": "cargo run",
+    "build": "cargo build --release",
+    "dev": "cargo run"
+  },
+  "dependencies": {
+    "@repo/engine": "workspace:*"
+  }
+}
